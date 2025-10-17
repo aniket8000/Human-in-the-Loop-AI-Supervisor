@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log
+.env
+
+# DB
+backend/data/*.db
+
+# Build
+dist/
+.vite/

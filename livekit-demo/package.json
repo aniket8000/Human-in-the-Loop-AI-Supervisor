@@ -1,0 +1,15 @@
+{
+  "name": "livekit-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "voiceAgent.js",
+  "scripts": {
+    "start": "node voiceAgent.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "livekit-server-sdk": "^2.14.0",
+    "node-fetch": "^3.3.2",
+    "say": "^0.16.0"
+  }
+}
